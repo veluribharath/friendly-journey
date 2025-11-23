@@ -1,0 +1,23 @@
+{
+  "name": "chrome-browser-simulator",
+  "version": "1.0.0",
+  "description": "A Chrome browser simulator that can render user-provided URLs",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/cli.js",
+    "simulate": "node src/cli.js"
+  },
+  "keywords": [
+    "chrome",
+    "browser",
+    "simulator",
+    "puppeteer",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^22.0.0"
+  }
+}
